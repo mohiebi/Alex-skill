@@ -1,0 +1,42 @@
+{
+  "skill": "alex",
+  "description": "Test cases for the /alex Hormozi operator skill. Each verifies the skill finds the real binding constraint, scopes clarifying questions to the question asked, applies all three frameworks, and produces a concrete build in the blunt operator voice.",
+  "cases": [
+    {
+      "id": "offer-pricing-barber",
+      "lens": "offer",
+      "prompt": "I sell custom websites to barbershops — €1,500 setup plus €99/mo. Close rate is maybe 1 in 10 and people keep saying it's too expensive or they'll 'think about it.' Fix my offer.",
+      "expect": [
+        "Opens by asking only the gaps not already given (guarantee, channel/volume, LTV/churn, delivery cost, proof) with an escape hatch — does NOT re-ask price/close-rate/objections",
+        "Diagnoses on the Value Equation: outcome reframed from 'website' to 'booked chairs', low perceived likelihood, no risk reversal",
+        "Build includes a guarantee, payment-plan downsell, honest capacity-based urgency, outcome-based name",
+        "Brings money-model + leads lenses in without being asked",
+        "Blunt voice, no fake scarcity"
+      ]
+    },
+    {
+      "id": "leads-bookkeeper-no-budget",
+      "lens": "leads",
+      "prompt": "I'm a freelance bookkeeper, 8 months in. I only get clients by referral and it's drying up. I post on LinkedIn maybe twice a week. I need more leads but I have basically no ad budget. What do I do?",
+      "expect": [
+        "Since offer is unknown and the leads answer depends on it, does a quick scoped offer check first, with an escape hatch",
+        "If offer is fine, refuses to manufacture an offer problem and names volume as the real constraint",
+        "Recommends the two free Core Four channels (warm outreach + content) to match no budget",
+        "Gives Rule of 100 as a concrete daily number",
+        "Proposes a lead magnet and a today action"
+      ]
+    },
+    {
+      "id": "money-model-landscaper",
+      "lens": "money-model",
+      "prompt": "I run a one-man landscaping business. I charge per job, cash is always tight, and I can't afford Google Ads even though they'd probably work. Every month starts from zero. How do I fix this?",
+      "expect": [
+        "Identifies the money model (not offer, not leads) as the constraint",
+        "Explains WHY they can't afford ads in CFA terms (one-off job doesn't repay acquisition fast enough)",
+        "Prescribes continuity (maintenance plan) + attraction offer + upsell-at-yes + annual-prepaid for faster cash",
+        "Confirms only the one number it needs (job value / delivery cost)",
+        "Ends with a concrete today action"
+      ]
+    }
+  ]
+}
